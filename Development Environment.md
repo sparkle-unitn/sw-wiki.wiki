@@ -29,6 +29,18 @@ We use clang-format for standard and automatic code formatting.
 
 When starting a new project [create the new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) from the [template](https://github.com/SPaRKLE-UniTN/sw-micro-template)
 
-#### Known Issues
+#### Serial terminal
+
+You can use the terminal you prefer. These are some recommendations:
+
+- GUI
+  - [Cutecom](https://gitlab.com/cutecom/cutecom/)
+  - [moserial](https://gitlab.gnome.org/GNOME/moserial/)
+- Minimal
+  - [minicom](https://github.com/Distrotech/minicom)
+
+---
+
+### Known Issues
 
 - If you have problem flashing and/or debugging the micro try to install manually [openocd](https://openocd.org/)
